@@ -1,0 +1,4 @@
+repeat,reports,photo,cut_after_acked_posts,server_rows_while_offline,outbox_while_offline,reconnect_to_empty_ms,server_rows_final,unique_ids,duplicates,lost,utc
+1,50,true,10,10,Outbox: 40 waiting,2944,50,50,0,0,2026-12-20T10:39:59.669Z
+2,50,true,10,10,Outbox: 40 waiting,5605,50,50,0,0,2026-12-20T10:41:15.783Z
+3,50,true,10,10,Outbox: 40 waiting,2907,50,50,0,0,2026-12-20T10:42:30.233Z

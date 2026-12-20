@@ -1,0 +1,2 @@
+reports,photo,left_in_outbox_when_cut,server_rows_while_cut,outbox_text_while_cut,reconnect_to_empty_ms,server_rows_final,unique_ids,duplicates,lost
+50,true,0,50,Outbox: 0 waiting,66,50,50,0,0

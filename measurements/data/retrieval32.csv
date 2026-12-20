@@ -1,0 +1,97 @@
+query_no,query,type,method,p_at_5,first_relevant_rank,method_mean_latency_s
+1,triage protocol for mass casualty earthquake,protocol,vector,0.0,,0.131
+1,triage protocol for mass casualty earthquake,protocol,hybrid,0.0,,0.522
+1,triage protocol for mass casualty earthquake,protocol,hybrid_rerank,0.6,2,2.116
+2,how to set up an on-site operations coordination centre,protocol,vector,0.6,1,0.131
+2,how to set up an on-site operations coordination centre,protocol,hybrid,0.2,4,0.522
+2,how to set up an on-site operations coordination centre,protocol,hybrid_rerank,0.2,3,2.116
+3,minimum covered living space per person in a shelter,protocol,vector,0.0,,0.131
+3,minimum covered living space per person in a shelter,protocol,hybrid,0.4,1,0.522
+3,minimum covered living space per person in a shelter,protocol,hybrid_rerank,0.4,1,2.116
+4,search and rescue levels for collapsed structures,protocol,vector,0.4,3,0.131
+4,search and rescue levels for collapsed structures,protocol,hybrid,0.6,2,0.522
+4,search and rescue levels for collapsed structures,protocol,hybrid_rerank,0.6,1,2.116
+5,assessing needs in the first 72 hours after a disaster,protocol,vector,0.4,1,0.131
+5,assessing needs in the first 72 hours after a disaster,protocol,hybrid,0.4,2,0.522
+5,assessing needs in the first 72 hours after a disaster,protocol,hybrid_rerank,0.4,1,2.116
+6,water quantity needed per person per day in emergencies,protocol,vector,0.0,,0.131
+6,water quantity needed per person per day in emergencies,protocol,hybrid,0.8,1,0.522
+6,water quantity needed per person per day in emergencies,protocol,hybrid_rerank,0.8,1,2.116
+7,INSARAG USAR team classification light medium heavy,protocol,vector,0.4,1,0.131
+7,INSARAG USAR team classification light medium heavy,protocol,hybrid,0.4,1,0.522
+7,INSARAG USAR team classification light medium heavy,protocol,hybrid_rerank,0.4,1,2.116
+8,Turkey 2023 earthquake Kahramanmaras deaths,historical_incident,vector,0.2,1,0.131
+8,Turkey 2023 earthquake Kahramanmaras deaths,historical_incident,hybrid,0.2,1,0.522
+8,Turkey 2023 earthquake Kahramanmaras deaths,historical_incident,hybrid_rerank,0.2,1,2.116
+9,Nepal earthquake 2015 deaths homeless,historical_incident,vector,0.4,2,0.131
+9,Nepal earthquake 2015 deaths homeless,historical_incident,hybrid,0.4,1,0.522
+9,Nepal earthquake 2015 deaths homeless,historical_incident,hybrid_rerank,0.4,1,2.116
+10,Pakistan floods 2022 deaths affected,historical_incident,vector,0.2,1,0.131
+10,Pakistan floods 2022 deaths affected,historical_incident,hybrid,0.2,1,0.522
+10,Pakistan floods 2022 deaths affected,historical_incident,hybrid_rerank,0.2,1,2.116
+11,maximum number of people per toilet in a camp,protocol,vector,0.0,,0.131
+11,maximum number of people per toilet in a camp,protocol,hybrid,0.6,1,0.522
+11,maximum number of people per toilet in a camp,protocol,hybrid_rerank,0.6,1,2.116
+12,food ration kilocalories per person per day,protocol,vector,0.2,2,0.131
+12,food ration kilocalories per person per day,protocol,hybrid,0.2,4,0.522
+12,food ration kilocalories per person per day,protocol,hybrid_rerank,0.0,,2.116
+13,cluster approach coordination roles in humanitarian response,protocol,vector,1.0,1,0.131
+13,cluster approach coordination roles in humanitarian response,protocol,hybrid,0.8,1,0.522
+13,cluster approach coordination roles in humanitarian response,protocol,hybrid_rerank,0.8,1,2.116
+14,marking system for buildings searched by USAR teams,protocol,vector,0.6,1,0.131
+14,marking system for buildings searched by USAR teams,protocol,hybrid,0.4,1,0.522
+14,marking system for buildings searched by USAR teams,protocol,hybrid_rerank,0.2,5,2.116
+15,safety and security of deployed team members,protocol,vector,0.6,3,0.131
+15,safety and security of deployed team members,protocol,hybrid,0.4,3,0.522
+15,safety and security of deployed team members,protocol,hybrid_rerank,0.8,2,2.116
+16,cash and voucher assistance in emergencies,protocol,vector,0.8,1,0.131
+16,cash and voucher assistance in emergencies,protocol,hybrid,0.8,1,0.522
+16,cash and voucher assistance in emergencies,protocol,hybrid_rerank,0.4,4,2.116
+17,protection of unaccompanied and separated children,protocol,vector,0.4,3,0.131
+17,protection of unaccompanied and separated children,protocol,hybrid,0.4,4,0.522
+17,protection of unaccompanied and separated children,protocol,hybrid_rerank,0.2,1,2.116
+18,handwashing and hygiene promotion during disease outbreaks,protocol,vector,0.2,2,0.131
+18,handwashing and hygiene promotion during disease outbreaks,protocol,hybrid,0.6,1,0.522
+18,handwashing and hygiene promotion during disease outbreaks,protocol,hybrid_rerank,0.8,1,2.116
+19,management of dead bodies after a disaster,protocol,vector,0.4,1,0.131
+19,management of dead bodies after a disaster,protocol,hybrid,0.4,1,0.522
+19,management of dead bodies after a disaster,protocol,hybrid_rerank,0.2,2,2.116
+20,reception and departure centre for international teams at the airport,protocol,vector,0.6,2,0.131
+20,reception and departure centre for international teams at the airport,protocol,hybrid,1.0,1,0.522
+20,reception and departure centre for international teams at the airport,protocol,hybrid_rerank,0.6,1,2.116
+21,structural assessment of a collapsed building before rescuers enter,protocol,vector,0.6,1,0.131
+21,structural assessment of a collapsed building before rescuers enter,protocol,hybrid,0.6,1,0.522
+21,structural assessment of a collapsed building before rescuers enter,protocol,hybrid_rerank,0.6,1,2.116
+22,how often to issue situation reports,protocol,vector,0.2,2,0.131
+22,how often to issue situation reports,protocol,hybrid,0.2,4,0.522
+22,how often to issue situation reports,protocol,hybrid_rerank,0.2,2,2.116
+23,measles vaccination campaign in emergencies,protocol,vector,1.0,1,0.131
+23,measles vaccination campaign in emergencies,protocol,hybrid,0.8,1,0.522
+23,measles vaccination campaign in emergencies,protocol,hybrid_rerank,0.8,1,2.116
+24,screening children for acute malnutrition with MUAC,protocol,vector,0.4,1,0.131
+24,screening children for acute malnutrition with MUAC,protocol,hybrid,0.6,1,0.522
+24,screening children for acute malnutrition with MUAC,protocol,hybrid_rerank,0.6,1,2.116
+25,keeping shelters warm in cold climates,protocol,vector,0.0,,0.131
+25,keeping shelters warm in cold climates,protocol,hybrid,0.4,1,0.522
+25,keeping shelters warm in cold climates,protocol,hybrid_rerank,0.4,1,2.116
+26,civil-military coordination in disaster response,protocol,vector,0.4,1,0.131
+26,civil-military coordination in disaster response,protocol,hybrid,0.2,1,0.522
+26,civil-military coordination in disaster response,protocol,hybrid_rerank,0.6,3,2.116
+27,medical care for crush injuries of trapped victims,protocol,vector,0.0,,0.131
+27,medical care for crush injuries of trapped victims,protocol,hybrid,0.0,,0.522
+27,medical care for crush injuries of trapped victims,protocol,hybrid_rerank,0.0,,2.116
+28,environmental emergency hazardous chemical release,protocol,vector,0.8,2,0.131
+28,environmental emergency hazardous chemical release,protocol,hybrid,0.8,1,0.522
+28,environmental emergency hazardous chemical release,protocol,hybrid_rerank,1.0,1,2.116
+29,Haiti earthquake 2010 deaths,historical_incident,vector,0.2,1,0.131
+29,Haiti earthquake 2010 deaths,historical_incident,hybrid,0.2,1,0.522
+29,Haiti earthquake 2010 deaths,historical_incident,hybrid_rerank,0.2,1,2.116
+30,Cyclone Nargis Myanmar 2008 deaths,historical_incident,vector,0.2,1,0.131
+30,Cyclone Nargis Myanmar 2008 deaths,historical_incident,hybrid,0.2,1,0.522
+30,Cyclone Nargis Myanmar 2008 deaths,historical_incident,hybrid_rerank,0.2,1,2.116
+31,Indian Ocean tsunami 2004 deaths,historical_incident,vector,1.0,1,0.131
+31,Indian Ocean tsunami 2004 deaths,historical_incident,hybrid,1.0,1,0.522
+31,Indian Ocean tsunami 2004 deaths,historical_incident,hybrid_rerank,1.0,1,2.116
+32,Kerala floods 2018 affected people,historical_incident,vector,0.2,5,0.131
+32,Kerala floods 2018 affected people,historical_incident,hybrid,0.2,1,0.522
+32,Kerala floods 2018 affected people,historical_incident,hybrid_rerank,0.2,1,2.116

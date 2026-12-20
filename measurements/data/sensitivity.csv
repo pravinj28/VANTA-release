@@ -1,0 +1,11 @@
+variant_kind,item,change,cells_changing_level,spearman_rho,max_abs_score_change
+weight,exposure,-20%,114,0.9996,4.77
+weight,exposure,+20%,76,0.9997,3.89
+weight,damage,-20%,8,0.9993,3.28
+weight,damage,+20%,11,0.9994,2.9
+weight,reports,-20%,61,1.0,2.68
+weight,reports,+20%,65,1.0,2.46
+weight,weather,-20%,13,1.0,0.73
+weight,weather,+20%,15,1.0,0.72
+threshold,all levels,-5 points,312,,
+threshold,all levels,+5 points,399,,

@@ -1,0 +1,4 @@
+zone_cell_id,risk_score,people,verified_shelter_places_assigned,unsheltered_verified_only,unsheltered_after_candidate_places,verified_shelter_coverage,coverage_incl_candidates,candidate_places_assigned,primary_min,primary_km,alternative_min,alternative_overlap,duration_h,confidence,recommendation_status
+c3411_1108,63.83,108124,188,107936,107104,0.0017,0.0094,832,64.0,28.31,66.4,0.099,28.1,0.2,escalated
+c3410_1107,59.68,56684,0,56684,56684,0.0,0.0,0,62.4,30.68,77.1,0.091,15.21,0.0,escalated
+c3411_1110,59.81,33993,0,33993,33993,0.0,0.0,0,72.3,29.08,85.2,0.093,9.7,0.0,escalated

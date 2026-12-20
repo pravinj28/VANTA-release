@@ -1,0 +1,15 @@
+infrastructure_type,operational_status,count
+fire_station,damaged,1
+fire_station,operational,1
+hospital,damaged,42
+hospital,destroyed,13
+hospital,operational,103
+hospital,partially_operational,31
+nursing_home,damaged,1
+nursing_home,operational,3
+nursing_home,partially_operational,1
+police_station,operational,170
+shelter,damaged,33
+shelter,destroyed,12
+shelter,operational,106
+shelter,partially_operational,31

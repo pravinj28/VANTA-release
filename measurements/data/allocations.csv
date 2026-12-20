@@ -1,0 +1,49 @@
+resource_type,unit,destination,delivered_quantity,type_need,type_stock,type_unallocated,type_need_coverage,eta_min,route_km,reachable,cell_risk_score,row_confidence,recommendation_status,recommendation_confidence
+ambulances,vehicles,risk cell c3411_1108,2,,12,0,,15.1,6.45,True,63.83,88.7,pending,88.7
+ambulances,vehicles,risk cell c3412_1108,2,,12,0,,7.1,2.55,True,52.71,88.7,pending,88.7
+ambulances,vehicles,risk cell c3412_1109,2,,12,0,,14.2,5.81,True,53.26,88.7,pending,88.7
+ambulances,vehicles,risk cell c3413_1107,2,,12,0,,7.6,3.24,True,55.22,88.7,pending,88.7
+ambulances,vehicles,risk cell c3413_1108,2,,12,0,,7.6,3.26,True,54.22,88.7,pending,88.7
+ambulances,vehicles,risk cell c3413_1109,2,,12,0,,13.7,6.6,True,52.41,88.7,pending,88.7
+blankets,units,Falcha,94,5394,800,0,0.1483,19.0,8.71,True,55.29,13.2,escalated,13.2
+blankets,units,Pati,102,5394,800,0,0.1483,19.0,8.71,True,55.29,13.2,escalated,13.2
+blankets,units,Unknown shelter (1ea81cda),94,5394,800,0,0.1483,7.6,2.95,True,55.22,13.2,escalated,13.2
+blankets,units,Unknown shelter (377ee5bc),102,5394,800,0,0.1483,22.7,10.05,True,52.91,13.2,escalated,13.2
+blankets,units,Unknown shelter (5ffba842),102,5394,800,0,0.1483,15.9,7.39,True,63.83,13.2,escalated,13.2
+blankets,units,Unknown shelter (640816d7),102,5394,800,0,0.1483,7.6,3.53,True,52.71,13.2,escalated,13.2
+blankets,units,Unknown shelter (a1fac946),102,5394,800,0,0.1483,22.7,10.05,True,52.91,13.2,escalated,13.2
+blankets,units,Unknown shelter (c69f2ba3),102,5394,800,0,0.1483,10.9,4.31,True,52.01,13.2,escalated,13.2
+food,packets,Falcha,176,5394,1500,0,0.2781,19.0,8.71,True,55.29,24.7,escalated,24.7
+food,packets,Pati,192,5394,1500,0,0.2781,19.0,8.71,True,55.29,24.7,escalated,24.7
+food,packets,Unknown shelter (1ea81cda),176,5394,1500,0,0.2781,7.6,2.95,True,55.22,24.7,escalated,24.7
+food,packets,Unknown shelter (377ee5bc),191,5394,1500,0,0.2781,22.7,10.05,True,52.91,24.7,escalated,24.7
+food,packets,Unknown shelter (5ffba842),192,5394,1500,0,0.2781,15.9,7.39,True,63.83,24.7,escalated,24.7
+food,packets,Unknown shelter (640816d7),191,5394,1500,0,0.2781,7.6,3.53,True,52.71,24.7,escalated,24.7
+food,packets,Unknown shelter (a1fac946),191,5394,1500,0,0.2781,22.7,10.05,True,52.91,24.7,escalated,24.7
+food,packets,Unknown shelter (c69f2ba3),191,5394,1500,0,0.2781,10.9,4.31,True,52.01,24.7,escalated,24.7
+medical_supplies,kits,risk cell c3411_1108,50,,300,0,,15.1,6.45,True,63.83,88.7,pending,88.7
+medical_supplies,kits,risk cell c3412_1108,49,,300,0,,7.1,2.55,True,52.71,88.7,pending,88.7
+medical_supplies,kits,risk cell c3412_1109,47,,300,0,,14.2,5.81,True,53.26,88.7,pending,88.7
+medical_supplies,kits,risk cell c3413_1107,51,,300,0,,7.6,3.24,True,55.22,88.7,pending,88.7
+medical_supplies,kits,risk cell c3413_1108,55,,300,0,,7.6,3.26,True,54.22,88.7,pending,88.7
+medical_supplies,kits,risk cell c3413_1109,48,,300,0,,13.7,6.6,True,52.41,88.7,pending,88.7
+rescue_teams,units,risk cell c3411_1108,1,36,4,0,0.1111,15.1,6.45,True,63.83,9.9,escalated,9.9
+rescue_teams,units,risk cell c3412_1107,1,36,4,0,0.1111,7.1,2.85,True,57.82,9.9,escalated,9.9
+rescue_teams,units,risk cell c3412_1109,1,36,4,0,0.1111,14.2,5.81,True,53.26,9.9,escalated,9.9
+rescue_teams,units,risk cell c3413_1108,1,36,4,0,0.1111,7.6,3.26,True,54.22,9.9,escalated,9.9
+tents,units,Falcha,15,126,150,24,1.0,19.0,8.71,True,55.29,88.7,pending,88.7
+tents,units,Pati,16,126,150,24,1.0,19.0,8.71,True,55.29,88.7,pending,88.7
+tents,units,Unknown shelter (1ea81cda),15,126,150,24,1.0,7.6,2.95,True,55.22,88.7,pending,88.7
+tents,units,Unknown shelter (377ee5bc),16,126,150,24,1.0,22.7,10.05,True,52.91,88.7,pending,88.7
+tents,units,Unknown shelter (5ffba842),16,126,150,24,1.0,15.9,7.39,True,63.83,88.7,pending,88.7
+tents,units,Unknown shelter (640816d7),16,126,150,24,1.0,7.6,3.53,True,52.71,88.7,pending,88.7
+tents,units,Unknown shelter (a1fac946),16,126,150,24,1.0,22.7,10.05,True,52.91,88.7,pending,88.7
+tents,units,Unknown shelter (c69f2ba3),16,126,150,24,1.0,10.9,4.31,True,52.01,88.7,pending,88.7
+water,liters,Falcha,2347,80910,20000,0,0.2472,19.0,8.71,True,55.29,21.9,escalated,21.9
+water,liters,Pati,2551,80910,20000,0,0.2472,19.0,8.71,True,55.29,21.9,escalated,21.9
+water,liters,Unknown shelter (1ea81cda),2347,80910,20000,0,0.2472,7.6,2.95,True,55.22,21.9,escalated,21.9
+water,liters,Unknown shelter (377ee5bc),2551,80910,20000,0,0.2472,22.7,10.05,True,52.91,21.9,escalated,21.9
+water,liters,Unknown shelter (5ffba842),2551,80910,20000,0,0.2472,15.9,7.39,True,63.83,21.9,escalated,21.9
+water,liters,Unknown shelter (640816d7),2551,80910,20000,0,0.2472,7.6,3.53,True,52.71,21.9,escalated,21.9
+water,liters,Unknown shelter (a1fac946),2551,80910,20000,0,0.2472,22.7,10.05,True,52.91,21.9,escalated,21.9
+water,liters,Unknown shelter (c69f2ba3),2551,80910,20000,0,0.2472,10.9,4.31,True,52.01,21.9,escalated,21.9
